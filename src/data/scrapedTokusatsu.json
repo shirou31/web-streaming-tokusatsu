@@ -1,14 +1,69 @@
 {
   "metadata": {
     "generatedAt": "2026-10-21T03:32:47.615Z",
-    "totalEpisodes": 798,
+    "totalEpisodes": 799,
     "primarySource": "TokusatsuIndo & Sawidago Network",
     "targetFormat": "Tokuflix REST Schema 01/02 Standard",
     "status": "success",
-    "lastUpdated": "2026-11-29T06:40:58.072Z",
+    "lastUpdated": "2026-11-29T23:53:06.753Z",
     "lastBotSource": "https://sawidagofansub.com/"
   },
   "episodes": [
+    {
+      "id": "scraped_prod_kakusei_hunter_omegahorn_ep18_mx2hvl4w",
+      "productionId": "prod_kakusei_hunter_omegahorn",
+      "franchise": "Metal Hero & Others",
+      "seriesTitle": "Kakusei Hunter Omegahorn",
+      "title": "Kakusei Hunter Omegahorn Episode 18 Sub Indo",
+      "episodeNumber": 18,
+      "seasonNumber": 1,
+      "era": "Reiwa",
+      "contentType": "tv_series",
+      "sourceUrl": "https://www.tokusatsuindo.com/kakusei-hunter-omegahorn-episode-18-sub-indonesia/",
+      "fansub": "TokusatsuIndo / Sawidago Network",
+      "language": "Indonesian (Sub Indo)",
+      "quality": "1440p QHD / 1080p FHD",
+      "thumbnail": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iHHmX7txgjptGkdqY3Q6V0r0Fk.jpg",
+      "driveDownloadUrl1": "https://drive.google.com/file/d/1MtK20A9y1eiJTCuTmiXgwUjDvYh_g-pW/view?usp=sharing",
+      "driveDownloadUrl2": "https://drive.google.com/file/d/1mshUDBETgVROgE-_G_H4tlEdoP0aWx1V/view?usp=sharing",
+      "servers": [
+        {
+          "id": "srv_1",
+          "name": "Server 1 (Direct Embed)",
+          "embedUrl": "https://player.tokusatsuindo.com/x/?t=eyJ2aWRlb19pZCI6Nzg4MH0.d089a6c7e43c3e8f5e38b4ea45b2bf75bdb232ad946ececbb8a8d968957f2554",
+          "directUrl": null,
+          "type": "embed",
+          "status": "online"
+        },
+        {
+          "id": "srv_2",
+          "name": "Server Google Drive 1 (Fast HD)",
+          "embedUrl": "https://drive.google.com/file/d/1MtK20A9y1eiJTCuTmiXgwUjDvYh_g-pW/view?usp=sharing",
+          "directUrl": "https://drive.google.com/file/d/1MtK20A9y1eiJTCuTmiXgwUjDvYh_g-pW/view?usp=sharing",
+          "type": "gdrive",
+          "status": "online"
+        },
+        {
+          "id": "srv_3",
+          "name": "Server Google Drive 2 (Mirror HD)",
+          "embedUrl": "https://drive.google.com/file/d/1mshUDBETgVROgE-_G_H4tlEdoP0aWx1V/view?usp=sharing",
+          "directUrl": "https://drive.google.com/file/d/1mshUDBETgVROgE-_G_H4tlEdoP0aWx1V/view?usp=sharing",
+          "type": "gdrive",
+          "status": "online"
+        }
+      ],
+      "skipMarkers": {
+        "skipIntro": {
+          "start": 90,
+          "end": 180
+        },
+        "skipOutro": {
+          "start": 1350,
+          "end": 1440
+        }
+      },
+      "scrapedAt": "2026-11-29T23:53:06.753Z"
+    },
     {
       "id": "scraped_sawidago_kamen-rider-my-th_ep12_mx1gzg6t",
       "productionId": "prod_kamen-rider-my-th",
