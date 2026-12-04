@@ -1,14 +1,564 @@
 {
   "metadata": {
     "generatedAt": "2026-10-21T03:32:47.615Z",
-    "totalEpisodes": 799,
+    "totalEpisodes": 809,
     "primarySource": "TokusatsuIndo & Sawidago Network",
     "targetFormat": "Tokuflix REST Schema 01/02 Standard",
     "status": "success",
-    "lastUpdated": "2026-11-29T23:53:06.753Z",
+    "lastUpdated": "2026-12-04T20:34:54.812Z",
     "lastBotSource": "https://sawidagofansub.com/"
   },
   "episodes": [
+    {
+      "id": "scraped_prod_b_robo_kabutack_ep52_mx9fzvzs",
+      "productionId": "prod_b_robo_kabutack",
+      "franchise": "Metal Hero & Others",
+      "seriesTitle": "B Robo Kabutack",
+      "title": "B Robo Kabutack Episode 52 Sub Indo",
+      "episodeNumber": 52,
+      "seasonNumber": 1,
+      "era": "Heisei",
+      "contentType": "tv_series",
+      "sourceUrl": "https://www.tokusatsuindo.com/b-robo-kabutack-episode-52-sub-indonesia/",
+      "fansub": "TokusatsuIndo / Sawidago Network",
+      "language": "Indonesian (Sub Indo)",
+      "quality": "1440p QHD / 1080p FHD",
+      "thumbnail": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iHHmX7txgjptGkdqY3Q6V0r0Fk.jpg",
+      "driveDownloadUrl1": "https://drive.google.com/file/d/1YNxXIGTsMlgZ-zIJKpGMRqIc3lFE5T3v/view?usp=drivesdk",
+      "driveDownloadUrl2": "https://drive.google.com/file/d/1P3WaeG3r_OCaOAnJSmbktZfsN0GJzyGW/view?usp=drivesdk",
+      "servers": [
+        {
+          "id": "srv_1",
+          "name": "Server 1 (Direct Embed)",
+          "embedUrl": "https://player.tokusatsuindo.com/x/?t=eyJ2aWRlb19pZCI6Njc0Mn0.4c5d41346503571176bd8c4fd23906463d64638546d7ed3133fc037661a37ffe",
+          "directUrl": null,
+          "type": "embed",
+          "status": "online"
+        },
+        {
+          "id": "srv_2",
+          "name": "Server Google Drive 1 (Fast HD)",
+          "embedUrl": "https://drive.google.com/file/d/1YNxXIGTsMlgZ-zIJKpGMRqIc3lFE5T3v/preview",
+          "directUrl": "https://drive.google.com/file/d/1YNxXIGTsMlgZ-zIJKpGMRqIc3lFE5T3v/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        },
+        {
+          "id": "srv_3",
+          "name": "Server Google Drive 2 (Mirror HD)",
+          "embedUrl": "https://drive.google.com/file/d/1P3WaeG3r_OCaOAnJSmbktZfsN0GJzyGW/preview",
+          "directUrl": "https://drive.google.com/file/d/1P3WaeG3r_OCaOAnJSmbktZfsN0GJzyGW/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        }
+      ],
+      "skipMarkers": {
+        "skipIntro": {
+          "start": 90,
+          "end": 180
+        },
+        "skipOutro": {
+          "start": 1350,
+          "end": 1440
+        }
+      },
+      "scrapedAt": "2026-12-04T20:34:51.448Z"
+    },
+    {
+      "id": "scraped_prod_b_robo_kabutack_ep51_mx9fzw92",
+      "productionId": "prod_b_robo_kabutack",
+      "franchise": "Metal Hero & Others",
+      "seriesTitle": "B Robo Kabutack",
+      "title": "B Robo Kabutack Episode 51 Sub Indo",
+      "episodeNumber": 51,
+      "seasonNumber": 1,
+      "era": "Heisei",
+      "contentType": "tv_series",
+      "sourceUrl": "https://www.tokusatsuindo.com/b-robo-kabutack-episode-51-sub-indonesia/",
+      "fansub": "TokusatsuIndo / Sawidago Network",
+      "language": "Indonesian (Sub Indo)",
+      "quality": "1440p QHD / 1080p FHD",
+      "thumbnail": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iHHmX7txgjptGkdqY3Q6V0r0Fk.jpg",
+      "driveDownloadUrl1": "https://drive.google.com/file/d/1VE5id3clZSexfTEv5spmcmnEjGK2a2mh/view?usp=drivesdk",
+      "driveDownloadUrl2": "https://drive.google.com/file/d/16glP9HZs0FYdGk2OdYPFK_KP-bWfUHY9/view?usp=drivesdk",
+      "servers": [
+        {
+          "id": "srv_1",
+          "name": "Server 1 (Direct Embed)",
+          "embedUrl": "https://player.tokusatsuindo.com/x/?t=eyJ2aWRlb19pZCI6Njc0MX0.eccd8682bac36feb45ac1b218b836beb17cf5c9e005d05317e49efa4778588ca",
+          "directUrl": null,
+          "type": "embed",
+          "status": "online"
+        },
+        {
+          "id": "srv_2",
+          "name": "Server Google Drive 1 (Fast HD)",
+          "embedUrl": "https://drive.google.com/file/d/1VE5id3clZSexfTEv5spmcmnEjGK2a2mh/preview",
+          "directUrl": "https://drive.google.com/file/d/1VE5id3clZSexfTEv5spmcmnEjGK2a2mh/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        },
+        {
+          "id": "srv_3",
+          "name": "Server Google Drive 2 (Mirror HD)",
+          "embedUrl": "https://drive.google.com/file/d/16glP9HZs0FYdGk2OdYPFK_KP-bWfUHY9/preview",
+          "directUrl": "https://drive.google.com/file/d/16glP9HZs0FYdGk2OdYPFK_KP-bWfUHY9/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        }
+      ],
+      "skipMarkers": {
+        "skipIntro": {
+          "start": 90,
+          "end": 180
+        },
+        "skipOutro": {
+          "start": 1350,
+          "end": 1440
+        }
+      },
+      "scrapedAt": "2026-12-04T20:34:51.782Z"
+    },
+    {
+      "id": "scraped_prod_b_robo_kabutack_ep50_mx9fzwiw",
+      "productionId": "prod_b_robo_kabutack",
+      "franchise": "Metal Hero & Others",
+      "seriesTitle": "B Robo Kabutack",
+      "title": "B Robo Kabutack Episode 50 Sub Indo",
+      "episodeNumber": 50,
+      "seasonNumber": 1,
+      "era": "Heisei",
+      "contentType": "tv_series",
+      "sourceUrl": "https://www.tokusatsuindo.com/b-robo-kabutack-episode-50-sub-indonesia/",
+      "fansub": "TokusatsuIndo / Sawidago Network",
+      "language": "Indonesian (Sub Indo)",
+      "quality": "1440p QHD / 1080p FHD",
+      "thumbnail": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iHHmX7txgjptGkdqY3Q6V0r0Fk.jpg",
+      "driveDownloadUrl1": "https://drive.google.com/file/d/16f28VYqzZbT52lb9L0s6n66F_7bySRQo/view?usp=drivesdk",
+      "driveDownloadUrl2": "https://drive.google.com/file/d/1JjylFkjRtqarA5ryx-VNGQINNUnbhVTZ/view?usp=drivesdk",
+      "servers": [
+        {
+          "id": "srv_1",
+          "name": "Server 1 (Direct Embed)",
+          "embedUrl": "https://player.tokusatsuindo.com/x/?t=eyJ2aWRlb19pZCI6Njc0MH0.7cd59aa7bef4e9bfd08ac642ac26eb94292b041246b7c350c9270e20a17b67d7",
+          "directUrl": null,
+          "type": "embed",
+          "status": "online"
+        },
+        {
+          "id": "srv_2",
+          "name": "Server Google Drive 1 (Fast HD)",
+          "embedUrl": "https://drive.google.com/file/d/16f28VYqzZbT52lb9L0s6n66F_7bySRQo/preview",
+          "directUrl": "https://drive.google.com/file/d/16f28VYqzZbT52lb9L0s6n66F_7bySRQo/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        },
+        {
+          "id": "srv_3",
+          "name": "Server Google Drive 2 (Mirror HD)",
+          "embedUrl": "https://drive.google.com/file/d/1JjylFkjRtqarA5ryx-VNGQINNUnbhVTZ/preview",
+          "directUrl": "https://drive.google.com/file/d/1JjylFkjRtqarA5ryx-VNGQINNUnbhVTZ/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        }
+      ],
+      "skipMarkers": {
+        "skipIntro": {
+          "start": 90,
+          "end": 180
+        },
+        "skipOutro": {
+          "start": 1350,
+          "end": 1440
+        }
+      },
+      "scrapedAt": "2026-12-04T20:34:52.136Z"
+    },
+    {
+      "id": "scraped_prod_b_robo_kabutack_ep49_mx9fzws9",
+      "productionId": "prod_b_robo_kabutack",
+      "franchise": "Metal Hero & Others",
+      "seriesTitle": "B Robo Kabutack",
+      "title": "B Robo Kabutack Episode 49 Sub Indo",
+      "episodeNumber": 49,
+      "seasonNumber": 1,
+      "era": "Heisei",
+      "contentType": "tv_series",
+      "sourceUrl": "https://www.tokusatsuindo.com/b-robo-kabutack-episode-49-sub-indonesia/",
+      "fansub": "TokusatsuIndo / Sawidago Network",
+      "language": "Indonesian (Sub Indo)",
+      "quality": "1440p QHD / 1080p FHD",
+      "thumbnail": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iHHmX7txgjptGkdqY3Q6V0r0Fk.jpg",
+      "driveDownloadUrl1": "https://drive.google.com/file/d/1WqImWyWvbdkgYU1uaO3LNGMiaOU06ca2/view?usp=drivesdk",
+      "driveDownloadUrl2": "https://drive.google.com/file/d/1jvuTXKXVsvl1pZGtpYhqnZdUU8nUZ1XQ/view?usp=drivesdk",
+      "servers": [
+        {
+          "id": "srv_1",
+          "name": "Server 1 (Direct Embed)",
+          "embedUrl": "https://player.tokusatsuindo.com/x/?t=eyJ2aWRlb19pZCI6NjczOX0.752df0c740f6b5beb58bfea23187e71df89b813016ba534f458ff4c159ee6908",
+          "directUrl": null,
+          "type": "embed",
+          "status": "online"
+        },
+        {
+          "id": "srv_2",
+          "name": "Server Google Drive 1 (Fast HD)",
+          "embedUrl": "https://drive.google.com/file/d/1WqImWyWvbdkgYU1uaO3LNGMiaOU06ca2/preview",
+          "directUrl": "https://drive.google.com/file/d/1WqImWyWvbdkgYU1uaO3LNGMiaOU06ca2/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        },
+        {
+          "id": "srv_3",
+          "name": "Server Google Drive 2 (Mirror HD)",
+          "embedUrl": "https://drive.google.com/file/d/1jvuTXKXVsvl1pZGtpYhqnZdUU8nUZ1XQ/preview",
+          "directUrl": "https://drive.google.com/file/d/1jvuTXKXVsvl1pZGtpYhqnZdUU8nUZ1XQ/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        }
+      ],
+      "skipMarkers": {
+        "skipIntro": {
+          "start": 90,
+          "end": 180
+        },
+        "skipOutro": {
+          "start": 1350,
+          "end": 1440
+        }
+      },
+      "scrapedAt": "2026-12-04T20:34:52.474Z"
+    },
+    {
+      "id": "scraped_prod_b_robo_kabutack_ep48_mx9fzx0s",
+      "productionId": "prod_b_robo_kabutack",
+      "franchise": "Metal Hero & Others",
+      "seriesTitle": "B Robo Kabutack",
+      "title": "B Robo Kabutack Episode 48 Sub Indo",
+      "episodeNumber": 48,
+      "seasonNumber": 1,
+      "era": "Heisei",
+      "contentType": "tv_series",
+      "sourceUrl": "https://www.tokusatsuindo.com/b-robo-kabutack-episode-48-sub-indonesia/",
+      "fansub": "TokusatsuIndo / Sawidago Network",
+      "language": "Indonesian (Sub Indo)",
+      "quality": "1440p QHD / 1080p FHD",
+      "thumbnail": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iHHmX7txgjptGkdqY3Q6V0r0Fk.jpg",
+      "driveDownloadUrl1": "https://drive.google.com/file/d/1721DEpNr3hzphChFB1x8B317xlEsu1Jf/view?usp=drivesdk",
+      "driveDownloadUrl2": "https://drive.google.com/file/d/1efDF7LpwqKIKULcvbzA9JxReg8n9iEK1/view?usp=drivesdk",
+      "servers": [
+        {
+          "id": "srv_1",
+          "name": "Server 1 (Direct Embed)",
+          "embedUrl": "https://player.tokusatsuindo.com/x/?t=eyJ2aWRlb19pZCI6NjczOH0.a31b42ce75cce38bf338a6ed5bc50a97adcc3a94216fc24c7132fbb0d7ad4ce5",
+          "directUrl": null,
+          "type": "embed",
+          "status": "online"
+        },
+        {
+          "id": "srv_2",
+          "name": "Server Google Drive 1 (Fast HD)",
+          "embedUrl": "https://drive.google.com/file/d/1721DEpNr3hzphChFB1x8B317xlEsu1Jf/preview",
+          "directUrl": "https://drive.google.com/file/d/1721DEpNr3hzphChFB1x8B317xlEsu1Jf/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        },
+        {
+          "id": "srv_3",
+          "name": "Server Google Drive 2 (Mirror HD)",
+          "embedUrl": "https://drive.google.com/file/d/1efDF7LpwqKIKULcvbzA9JxReg8n9iEK1/preview",
+          "directUrl": "https://drive.google.com/file/d/1efDF7LpwqKIKULcvbzA9JxReg8n9iEK1/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        }
+      ],
+      "skipMarkers": {
+        "skipIntro": {
+          "start": 90,
+          "end": 180
+        },
+        "skipOutro": {
+          "start": 1350,
+          "end": 1440
+        }
+      },
+      "scrapedAt": "2026-12-04T20:34:52.780Z"
+    },
+    {
+      "id": "scraped_prod_b_robo_kabutack_ep47_mx9fzxab",
+      "productionId": "prod_b_robo_kabutack",
+      "franchise": "Metal Hero & Others",
+      "seriesTitle": "B Robo Kabutack",
+      "title": "B Robo Kabutack Episode 47 Sub Indo",
+      "episodeNumber": 47,
+      "seasonNumber": 1,
+      "era": "Heisei",
+      "contentType": "tv_series",
+      "sourceUrl": "https://www.tokusatsuindo.com/b-robo-kabutack-episode-47-sub-indonesia/",
+      "fansub": "TokusatsuIndo / Sawidago Network",
+      "language": "Indonesian (Sub Indo)",
+      "quality": "1440p QHD / 1080p FHD",
+      "thumbnail": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iHHmX7txgjptGkdqY3Q6V0r0Fk.jpg",
+      "driveDownloadUrl1": "https://drive.google.com/file/d/1LEjIY-dMHOqkariPykJhff_ceb3BwpyD/view?usp=drivesdk",
+      "driveDownloadUrl2": "https://drive.google.com/file/d/1uJS_rL2F5mP9YzvgmJTrfchT19v2TEVX/view?usp=drivesdk",
+      "servers": [
+        {
+          "id": "srv_1",
+          "name": "Server 1 (Direct Embed)",
+          "embedUrl": "https://player.tokusatsuindo.com/x/?t=eyJ2aWRlb19pZCI6NjczN30.752c2902b5974549752afaf1f34b597dfd78b770319258332e8f117ebfd529a1",
+          "directUrl": null,
+          "type": "embed",
+          "status": "online"
+        },
+        {
+          "id": "srv_2",
+          "name": "Server Google Drive 1 (Fast HD)",
+          "embedUrl": "https://drive.google.com/file/d/1LEjIY-dMHOqkariPykJhff_ceb3BwpyD/preview",
+          "directUrl": "https://drive.google.com/file/d/1LEjIY-dMHOqkariPykJhff_ceb3BwpyD/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        },
+        {
+          "id": "srv_3",
+          "name": "Server Google Drive 2 (Mirror HD)",
+          "embedUrl": "https://drive.google.com/file/d/1uJS_rL2F5mP9YzvgmJTrfchT19v2TEVX/preview",
+          "directUrl": "https://drive.google.com/file/d/1uJS_rL2F5mP9YzvgmJTrfchT19v2TEVX/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        }
+      ],
+      "skipMarkers": {
+        "skipIntro": {
+          "start": 90,
+          "end": 180
+        },
+        "skipOutro": {
+          "start": 1350,
+          "end": 1440
+        }
+      },
+      "scrapedAt": "2026-12-04T20:34:53.123Z"
+    },
+    {
+      "id": "scraped_prod_b_robo_kabutack_ep46_mx9fzxkl",
+      "productionId": "prod_b_robo_kabutack",
+      "franchise": "Metal Hero & Others",
+      "seriesTitle": "B Robo Kabutack",
+      "title": "B Robo Kabutack Episode 46 Sub Indo",
+      "episodeNumber": 46,
+      "seasonNumber": 1,
+      "era": "Heisei",
+      "contentType": "tv_series",
+      "sourceUrl": "https://www.tokusatsuindo.com/b-robo-kabutack-episode-46-sub-indonesia/",
+      "fansub": "TokusatsuIndo / Sawidago Network",
+      "language": "Indonesian (Sub Indo)",
+      "quality": "1440p QHD / 1080p FHD",
+      "thumbnail": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iHHmX7txgjptGkdqY3Q6V0r0Fk.jpg",
+      "driveDownloadUrl1": "https://drive.google.com/file/d/1TBQoYFpILXpsts2XM_qLtavQf_pee7pI/view?usp=drivesdk",
+      "driveDownloadUrl2": "https://drive.google.com/file/d/1Ane8s2IVvqCgofsJaXlTQijTW3aNxG4B/view?usp=drivesdk",
+      "servers": [
+        {
+          "id": "srv_1",
+          "name": "Server 1 (Direct Embed)",
+          "embedUrl": "https://player.tokusatsuindo.com/x/?t=eyJ2aWRlb19pZCI6NjczNn0.4a72d0581075d33d69e034229c60671188b6449fe3a68711c2226aec1c523d5c",
+          "directUrl": null,
+          "type": "embed",
+          "status": "online"
+        },
+        {
+          "id": "srv_2",
+          "name": "Server Google Drive 1 (Fast HD)",
+          "embedUrl": "https://drive.google.com/file/d/1TBQoYFpILXpsts2XM_qLtavQf_pee7pI/preview",
+          "directUrl": "https://drive.google.com/file/d/1TBQoYFpILXpsts2XM_qLtavQf_pee7pI/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        },
+        {
+          "id": "srv_3",
+          "name": "Server Google Drive 2 (Mirror HD)",
+          "embedUrl": "https://drive.google.com/file/d/1Ane8s2IVvqCgofsJaXlTQijTW3aNxG4B/preview",
+          "directUrl": "https://drive.google.com/file/d/1Ane8s2IVvqCgofsJaXlTQijTW3aNxG4B/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        }
+      ],
+      "skipMarkers": {
+        "skipIntro": {
+          "start": 90,
+          "end": 180
+        },
+        "skipOutro": {
+          "start": 1350,
+          "end": 1440
+        }
+      },
+      "scrapedAt": "2026-12-04T20:34:53.493Z"
+    },
+    {
+      "id": "scraped_prod_b_robo_kabutack_ep45_mx9fzy1q",
+      "productionId": "prod_b_robo_kabutack",
+      "franchise": "Metal Hero & Others",
+      "seriesTitle": "B Robo Kabutack",
+      "title": "B Robo Kabutack Episode 45 Sub Indo",
+      "episodeNumber": 45,
+      "seasonNumber": 1,
+      "era": "Heisei",
+      "contentType": "tv_series",
+      "sourceUrl": "https://www.tokusatsuindo.com/b-robo-kabutack-episode-45-sub-indonesia/",
+      "fansub": "TokusatsuIndo / Sawidago Network",
+      "language": "Indonesian (Sub Indo)",
+      "quality": "1440p QHD / 1080p FHD",
+      "thumbnail": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iHHmX7txgjptGkdqY3Q6V0r0Fk.jpg",
+      "driveDownloadUrl1": "https://drive.google.com/file/d/15iRed8IuXYHJ_YPvg4jAVPXOFjW5VlQ3/view?usp=drivesdk",
+      "driveDownloadUrl2": "https://drive.google.com/file/d/1409O5-xwm8uma4RTpwhOeoXwUKkT49W1/view?usp=drivesdk",
+      "servers": [
+        {
+          "id": "srv_1",
+          "name": "Server 1 (Direct Embed)",
+          "embedUrl": "https://player.tokusatsuindo.com/x/?t=eyJ2aWRlb19pZCI6NjczNX0.8637e705577132ea063f2461e37e5755f46fd6e742789b8f26ea5b845b3dbdf4",
+          "directUrl": null,
+          "type": "embed",
+          "status": "online"
+        },
+        {
+          "id": "srv_2",
+          "name": "Server Google Drive 1 (Fast HD)",
+          "embedUrl": "https://drive.google.com/file/d/15iRed8IuXYHJ_YPvg4jAVPXOFjW5VlQ3/preview",
+          "directUrl": "https://drive.google.com/file/d/15iRed8IuXYHJ_YPvg4jAVPXOFjW5VlQ3/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        },
+        {
+          "id": "srv_3",
+          "name": "Server Google Drive 2 (Mirror HD)",
+          "embedUrl": "https://drive.google.com/file/d/1409O5-xwm8uma4RTpwhOeoXwUKkT49W1/preview",
+          "directUrl": "https://drive.google.com/file/d/1409O5-xwm8uma4RTpwhOeoXwUKkT49W1/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        }
+      ],
+      "skipMarkers": {
+        "skipIntro": {
+          "start": 90,
+          "end": 180
+        },
+        "skipOutro": {
+          "start": 1350,
+          "end": 1440
+        }
+      },
+      "scrapedAt": "2026-12-04T20:34:54.110Z"
+    },
+    {
+      "id": "scraped_prod_b_robo_kabutack_ep44_mx9fzyan",
+      "productionId": "prod_b_robo_kabutack",
+      "franchise": "Metal Hero & Others",
+      "seriesTitle": "B Robo Kabutack",
+      "title": "B Robo Kabutack Episode 44 Sub Indo",
+      "episodeNumber": 44,
+      "seasonNumber": 1,
+      "era": "Heisei",
+      "contentType": "tv_series",
+      "sourceUrl": "https://www.tokusatsuindo.com/b-robo-kabutack-episode-44-sub-indonesia/",
+      "fansub": "TokusatsuIndo / Sawidago Network",
+      "language": "Indonesian (Sub Indo)",
+      "quality": "1440p QHD / 1080p FHD",
+      "thumbnail": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iHHmX7txgjptGkdqY3Q6V0r0Fk.jpg",
+      "driveDownloadUrl1": "https://drive.google.com/file/d/1n5aKkny8CUk2sG9xjfAT-p885shz0B9a/view?usp=drivesdk",
+      "driveDownloadUrl2": "https://drive.google.com/file/d/1P74j_Q3pXgM6iIkG58ARgziG2poqkb-e/view?usp=drivesdk",
+      "servers": [
+        {
+          "id": "srv_1",
+          "name": "Server 1 (Direct Embed)",
+          "embedUrl": "https://player.tokusatsuindo.com/x/?t=eyJ2aWRlb19pZCI6NjczNH0.75db953105f8424d7c4495ca74dae6432bad92cbd885893fe09525c8e6c3d12d",
+          "directUrl": null,
+          "type": "embed",
+          "status": "online"
+        },
+        {
+          "id": "srv_2",
+          "name": "Server Google Drive 1 (Fast HD)",
+          "embedUrl": "https://drive.google.com/file/d/1n5aKkny8CUk2sG9xjfAT-p885shz0B9a/preview",
+          "directUrl": "https://drive.google.com/file/d/1n5aKkny8CUk2sG9xjfAT-p885shz0B9a/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        },
+        {
+          "id": "srv_3",
+          "name": "Server Google Drive 2 (Mirror HD)",
+          "embedUrl": "https://drive.google.com/file/d/1P74j_Q3pXgM6iIkG58ARgziG2poqkb-e/preview",
+          "directUrl": "https://drive.google.com/file/d/1P74j_Q3pXgM6iIkG58ARgziG2poqkb-e/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        }
+      ],
+      "skipMarkers": {
+        "skipIntro": {
+          "start": 90,
+          "end": 180
+        },
+        "skipOutro": {
+          "start": 1350,
+          "end": 1440
+        }
+      },
+      "scrapedAt": "2026-12-04T20:34:54.431Z"
+    },
+    {
+      "id": "scraped_prod_b_robo_kabutack_ep43_mx9fzyl7",
+      "productionId": "prod_b_robo_kabutack",
+      "franchise": "Metal Hero & Others",
+      "seriesTitle": "B Robo Kabutack",
+      "title": "B Robo Kabutack Episode 43 Sub Indo",
+      "episodeNumber": 43,
+      "seasonNumber": 1,
+      "era": "Heisei",
+      "contentType": "tv_series",
+      "sourceUrl": "https://www.tokusatsuindo.com/b-robo-kabutack-episode-43-sub-indonesia/",
+      "fansub": "TokusatsuIndo / Sawidago Network",
+      "language": "Indonesian (Sub Indo)",
+      "quality": "1440p QHD / 1080p FHD",
+      "thumbnail": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iHHmX7txgjptGkdqY3Q6V0r0Fk.jpg",
+      "driveDownloadUrl1": "https://drive.google.com/file/d/1Fi_VKvwLUlKcIZc_jDO6gvSE7612qeH3/view?usp=drivesdk",
+      "driveDownloadUrl2": "https://drive.google.com/file/d/10FCMtX_0mm-MebM26AQ2oQeXLdO-UZSn/view?usp=drivesdk",
+      "servers": [
+        {
+          "id": "srv_1",
+          "name": "Server 1 (Direct Embed)",
+          "embedUrl": "https://player.tokusatsuindo.com/x/?t=eyJ2aWRlb19pZCI6NjczM30.c9b888a646edda5186b473adfbdbfa9018bae141a5f5e90c9ec7c36d18b779fd",
+          "directUrl": null,
+          "type": "embed",
+          "status": "online"
+        },
+        {
+          "id": "srv_2",
+          "name": "Server Google Drive 1 (Fast HD)",
+          "embedUrl": "https://drive.google.com/file/d/1Fi_VKvwLUlKcIZc_jDO6gvSE7612qeH3/preview",
+          "directUrl": "https://drive.google.com/file/d/1Fi_VKvwLUlKcIZc_jDO6gvSE7612qeH3/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        },
+        {
+          "id": "srv_3",
+          "name": "Server Google Drive 2 (Mirror HD)",
+          "embedUrl": "https://drive.google.com/file/d/10FCMtX_0mm-MebM26AQ2oQeXLdO-UZSn/preview",
+          "directUrl": "https://drive.google.com/file/d/10FCMtX_0mm-MebM26AQ2oQeXLdO-UZSn/view?usp=drivesdk",
+          "type": "gdrive",
+          "status": "online"
+        }
+      ],
+      "skipMarkers": {
+        "skipIntro": {
+          "start": 90,
+          "end": 180
+        },
+        "skipOutro": {
+          "start": 1350,
+          "end": 1440
+        }
+      },
+      "scrapedAt": "2026-12-04T20:34:54.811Z"
+    },
     {
       "id": "scraped_prod_kakusei_hunter_omegahorn_ep18_mx2hvl4w",
       "productionId": "prod_kakusei_hunter_omegahorn",
