@@ -1,14 +1,69 @@
 {
   "metadata": {
     "generatedAt": "2026-10-21T03:32:47.615Z",
-    "totalEpisodes": 813,
+    "totalEpisodes": 814,
     "primarySource": "TokusatsuIndo & Sawidago Network",
     "targetFormat": "Tokuflix REST Schema 01/02 Standard",
     "status": "success",
-    "lastUpdated": "2026-12-13T21:10:15.116Z",
+    "lastUpdated": "2026-12-19T11:45:04.962Z",
     "lastBotSource": "https://sawidagofansub.com/"
   },
   "episodes": [
+    {
+      "id": "scraped_prod_super_space_sheriff_gavan_infinity_the_movie_the_day_the_sun_cried_ep1_mxucoddt",
+      "productionId": "prod_super_space_sheriff_gavan_infinity_the_movie_the_day_the_sun_cried",
+      "franchise": "Metal Hero & Others",
+      "seriesTitle": "Super Space Sheriff Gavan Infinity The Movie: The Day the Sun Cried",
+      "title": "Super Space Sheriff Gavan Infinity The Movie: The Day the Sun Cried Sub Indo",
+      "episodeNumber": 1,
+      "seasonNumber": 1,
+      "era": "Heisei",
+      "contentType": "movie",
+      "sourceUrl": "https://www.tokusatsuindo.com/super-space-sheriff-gavan-infinity-the-movie-the-day-the-sun-cried-sub-indonesia/",
+      "fansub": "TokusatsuIndo / Sawidago Network",
+      "language": "Indonesian (Sub Indo)",
+      "quality": "1440p QHD / 1080p FHD",
+      "thumbnail": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iHHmX7txgjptGkdqY3Q6V0r0Fk.jpg",
+      "driveDownloadUrl1": "https://drive.google.com/file/d/1jgh0MY53L42DNBE8Qaewq1FYfc_WrKpJ/view?usp=sharing",
+      "driveDownloadUrl2": "https://drive.google.com/file/d/1alckOZxTDAUJ4tqJ7H7wweRu2Hu8YAIV/view?usp=sharing",
+      "servers": [
+        {
+          "id": "srv_1",
+          "name": "Server 1 (Direct Embed)",
+          "embedUrl": "https://player.tokusatsuindo.com/x/?t=eyJ2aWRlb19pZCI6Nzg4NX0.64ab3451f0edd4a8b555a442300e3fd70cd15f030d42bab05a795d951af74589",
+          "directUrl": null,
+          "type": "embed",
+          "status": "online"
+        },
+        {
+          "id": "srv_2",
+          "name": "Server Google Drive 1 (Fast HD)",
+          "embedUrl": "https://drive.google.com/file/d/1jgh0MY53L42DNBE8Qaewq1FYfc_WrKpJ/view?usp=sharing",
+          "directUrl": "https://drive.google.com/file/d/1jgh0MY53L42DNBE8Qaewq1FYfc_WrKpJ/view?usp=sharing",
+          "type": "gdrive",
+          "status": "online"
+        },
+        {
+          "id": "srv_3",
+          "name": "Server Google Drive 2 (Mirror HD)",
+          "embedUrl": "https://drive.google.com/file/d/1alckOZxTDAUJ4tqJ7H7wweRu2Hu8YAIV/view?usp=sharing",
+          "directUrl": "https://drive.google.com/file/d/1alckOZxTDAUJ4tqJ7H7wweRu2Hu8YAIV/view?usp=sharing",
+          "type": "gdrive",
+          "status": "online"
+        }
+      ],
+      "skipMarkers": {
+        "skipIntro": {
+          "start": 90,
+          "end": 180
+        },
+        "skipOutro": {
+          "start": 1350,
+          "end": 1440
+        }
+      },
+      "scrapedAt": "2026-12-19T11:45:04.962Z"
+    },
     {
       "id": "scraped_prod_kakusei_hunter_omegahorn_ep20_mxmc82mj",
       "productionId": "prod_kakusei_hunter_omegahorn",
