@@ -1,14 +1,51 @@
 {
   "metadata": {
     "generatedAt": "2026-10-21T03:32:47.615Z",
-    "totalEpisodes": 814,
+    "totalEpisodes": 815,
     "primarySource": "TokusatsuIndo & Sawidago Network",
     "targetFormat": "Tokuflix REST Schema 01/02 Standard",
     "status": "success",
-    "lastUpdated": "2026-12-19T11:45:04.962Z",
+    "lastUpdated": "2026-12-20T04:26:17.009Z",
     "lastBotSource": "https://sawidagofansub.com/"
   },
   "episodes": [
+    {
+      "id": "scraped_sawidago_kamen-rider-my-th_ep15_mxvcf6bj",
+      "productionId": "prod_kamen-rider-my-th",
+      "franchise": "Kamen Rider",
+      "seriesTitle": "Kamen Rider My-Th",
+      "title": "Kamen Rider My-Th Episode 15 Sub Indo",
+      "episodeNumber": 15,
+      "seasonNumber": 1,
+      "era": "Reiwa",
+      "contentType": "tv_series",
+      "sourceUrl": "https://sawidagofansub.com/?p=3863",
+      "fansub": "SawidagoFansub (Official Release)",
+      "language": "Indonesian (Sub Indo)",
+      "quality": "1440p QHD / 1080p FHD",
+      "thumbnail": "/posters/poster_kamen_rider_myth.png",
+      "servers": [
+        {
+          "id": "srv_1",
+          "name": "Server 1 (Google Drive Direct HD / 1440p)",
+          "embedUrl": "https://drive.google.com/file/d/1ZawtRzBvTNufMEWid4xcyOevN7r7z74o/preview",
+          "directUrl": "https://drive.google.com/file/d/1ZawtRzBvTNufMEWid4xcyOevN7r7z74o/view?usp=sharing",
+          "type": "gdrive",
+          "status": "online"
+        }
+      ],
+      "skipMarkers": {
+        "skipIntro": {
+          "start": 90,
+          "end": 180
+        },
+        "skipOutro": {
+          "start": 1350,
+          "end": 1440
+        }
+      },
+      "scrapedAt": "2026-12-20T04:25:42.079Z"
+    },
     {
       "id": "scraped_prod_super_space_sheriff_gavan_infinity_the_movie_the_day_the_sun_cried_ep1_mxucoddt",
       "productionId": "prod_super_space_sheriff_gavan_infinity_the_movie_the_day_the_sun_cried",
