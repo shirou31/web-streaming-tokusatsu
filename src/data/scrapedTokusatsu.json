@@ -1,14 +1,69 @@
 {
   "metadata": {
     "generatedAt": "2026-10-21T03:32:47.615Z",
-    "totalEpisodes": 818,
+    "totalEpisodes": 819,
     "primarySource": "TokusatsuIndo & Sawidago Network",
     "targetFormat": "Tokuflix REST Schema 01/02 Standard",
     "status": "success",
-    "lastUpdated": "2026-12-27T12:55:25.638Z",
+    "lastUpdated": "2026-12-31T21:16:15.867Z",
     "lastBotSource": "https://sawidagofansub.com/"
   },
   "episodes": [
+    {
+      "id": "scraped_prod_kamen_rider_shinobi_final_ninpow_ep1_myc2d4ze",
+      "productionId": "prod_kamen_rider_shinobi_final_ninpow",
+      "franchise": "Kamen Rider",
+      "seriesTitle": "Kamen Rider Shinobi: Final NinPow!!!",
+      "title": "Kamen Rider Shinobi: Final NinPow!!! Episode 1 Sub Indo",
+      "episodeNumber": 1,
+      "seasonNumber": 1,
+      "era": "Heisei",
+      "contentType": "tv_series",
+      "sourceUrl": "https://www.tokusatsuindo.com/kamen-rider-shinobi-final-ninpow-sub-indonesia/",
+      "fansub": "TokusatsuIndo / Sawidago Network",
+      "language": "Indonesian (Sub Indo)",
+      "quality": "1440p QHD / 1080p FHD",
+      "thumbnail": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iHHmX7txgjptGkdqY3Q6V0r0Fk.jpg",
+      "driveDownloadUrl1": "https://drive.google.com/file/d/1vmCW1RnLJ1O0McbAVFsitKjRUTZdctKe/view?usp=sharing",
+      "driveDownloadUrl2": "https://drive.google.com/file/d/1YB196S40W-UNaNwsOlsajRhS6hAKVCG0/view?usp=sharing",
+      "servers": [
+        {
+          "id": "srv_1",
+          "name": "Server 1 (Direct Embed)",
+          "embedUrl": "https://player.tokusatsuindo.com/x/?t=eyJ2aWRlb19pZCI6Nzg5MH0.66cbf01e3c0e2472b08bb2b14643f9568c603d8191cfc579324ed87fdbf9fe52",
+          "directUrl": null,
+          "type": "embed",
+          "status": "online"
+        },
+        {
+          "id": "srv_2",
+          "name": "Server Google Drive 1 (Fast HD)",
+          "embedUrl": "https://drive.google.com/file/d/1vmCW1RnLJ1O0McbAVFsitKjRUTZdctKe/view?usp=sharing",
+          "directUrl": "https://drive.google.com/file/d/1vmCW1RnLJ1O0McbAVFsitKjRUTZdctKe/view?usp=sharing",
+          "type": "gdrive",
+          "status": "online"
+        },
+        {
+          "id": "srv_3",
+          "name": "Server Google Drive 2 (Mirror HD)",
+          "embedUrl": "https://drive.google.com/file/d/1YB196S40W-UNaNwsOlsajRhS6hAKVCG0/view?usp=sharing",
+          "directUrl": "https://drive.google.com/file/d/1YB196S40W-UNaNwsOlsajRhS6hAKVCG0/view?usp=sharing",
+          "type": "gdrive",
+          "status": "online"
+        }
+      ],
+      "skipMarkers": {
+        "skipIntro": {
+          "start": 90,
+          "end": 180
+        },
+        "skipOutro": {
+          "start": 1350,
+          "end": 1440
+        }
+      },
+      "scrapedAt": "2026-12-31T21:16:15.866Z"
+    },
     {
       "id": "scraped_prod_kakusei_hunter_omegahorn_ep22_my5upneu",
       "productionId": "prod_kakusei_hunter_omegahorn",
